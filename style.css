@@ -1,0 +1,103 @@
+/* RESET DI BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  color: #d4d4d4;
+  background-image: 
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.726) 50%, rgb(0, 0, 0) 100%),
+    url('fq-home.jpg');
+}
+
+/* LAYOUT PRINCIPALE */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+
+
+/* CONTENUTO PRINCIPALE */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.header {
+  background-color: #0a0303;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  padding: 30px 20px;
+  padding-top: 20px;
+  justify-content: space-between; /* titolo a sinistra, menu a destra */
+}
+
+.header h1 {
+  color: #c4afaf;
+  margin: 0; /* rimuove margini default */
+}
+
+.button-container{
+  display: flex;                /* li in riga */
+  list-style: none;             /* rimuove i bullet */
+  margin: 0;
+  padding: 0;
+  gap: 80px;
+  width: auto;
+    margin-right: 400px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #cab9b9;
+}
+.menu button{
+  padding: 20px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  background-color: #270f0f;
+  border-radius: 10px;
+  border: 0;
+  font-weight: bolder;
+  font-size: 17px;
+}
+
+
+.header h1 {
+  font-size: 1.6rem;
+}
+
+/* AREA CONTENUTO */
+.content {
+  flex: 1;
+  padding: 25px;
+}
+
+/* BOTTONI */
+.btn-primary {
+  background-color: #534433;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: #411313;
+}
+.central-btn{
+    display: flex;
+    justify-content: center;
+}
